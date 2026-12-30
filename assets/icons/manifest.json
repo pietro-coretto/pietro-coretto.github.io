@@ -1,0 +1,19 @@
+{
+	"name": "Pietro Coretto",
+	"short_name": "Pietro Coretto",
+	"description": "Homepage: Pietro Coretto",
+	"start_url": "/",
+	"lang": "en-US",
+	"icons": [
+		{
+			"src": "/assets/icons/favicon-192x192.png",
+			"sizes": "192x192",
+			"type": "image/png"
+		},
+		{
+			"src": "/assets/icons/favicon-512x512.png",
+			"sizes": "512x512",
+			"type": "image/png"
+		}
+	]
+}
